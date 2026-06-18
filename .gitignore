@@ -1,0 +1,19 @@
+# Vendored Isaac installs — not project source (multi-GB; IsaacLab has its own .git)
+/isaacsim/
+/IsaacLab/
+
+# Training artifacts — regenerable & large (checkpoints, tensorboard, videos, logs)
+logs/
+*.pt
+*.mp4
+*.tfevents.*
+events.out.tfevents.*
+
+# Local Claude/harness state (plans, etc.)
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
