@@ -9,8 +9,12 @@ logs/
 *.tfevents.*
 events.out.tfevents.*
 
-# Local Claude/harness state (plans, etc.)
+# Local Claude/harness state (plans, etc.) — CLAUDE.md kept private (author-only)
 .claude/
+/CLAUDE.md
+
+# Unrelated exploration from a different project (RB3-730 ROS2/MoveIt/Isaac bridge + CAD blobs)
+/isaac_sim_scripts/
 
 # Python
 __pycache__/
